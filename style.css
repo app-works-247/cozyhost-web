@@ -212,6 +212,13 @@ main.landing { max-width: none; padding: 0; }
 .done .check { background: var(--accent); border-color: var(--accent); box-shadow: inset 0 0 0 3px var(--surface); }
 .done { color: var(--muted); text-decoration: line-through; }
 
+.guest-note {
+  margin: 12px 0 0;
+  color: var(--accent);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
 .reminder {
   display: flex;
   gap: 12px;
