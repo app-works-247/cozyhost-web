@@ -259,9 +259,23 @@ main.landing { max-width: none; padding: 0; }
   grid-template-columns: repeat(4, 1fr);
   gap: 18px;
 }
-.kit-grid article { display: flex; flex-direction: column; }
+.kit-grid article { display: flex; flex-direction: column; padding: 0; overflow: hidden; }
+.kit-grid img {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 3 / 2;
+  object-fit: cover;
+}
+.kit-body { display: flex; flex-direction: column; flex: 1; padding: 16px 18px 18px; }
+.kit-grid h3 { margin-top: 0; }
 .kit-grid p { flex: 1; }
-.kit-grid small { margin-top: 14px; color: var(--kit); font-weight: 600; font-size: 0.85rem; }
+.kit-grid small { margin-top: 12px; color: var(--accent); font-weight: 600; font-size: 0.85rem; }
+
+/* Credits */
+
+.credits { padding-left: 1.2em; }
+.credits li { margin-bottom: 0.5em; }
 
 /* How it works */
 
